@@ -1,0 +1,19 @@
+item,value,unit,source,how_sure
+complaints_per_month_average,4500,complaints,volume_by_month.csv,measured
+tokens_in_per_complaint,1400,tokens,"measured on the 200-case test set (complaint, instructions, examples)",measured
+tokens_out_per_complaint,220,tokens,measured on the 200-case test set,measured
+price_per_million_tokens_in,3.00,USD,illustrative price,price will move
+price_per_million_tokens_out,15.00,USD,illustrative price,price will move
+build_team_people,3,people,delivery plan,fairly sure
+build_months,4,months,delivery plan,fairly sure
+build_cost_per_person_month,9500,USD,partner rate card,confirmed
+share_sent_to_a_person,0.30,fraction,assumption pending the first test results,guess
+minutes_per_reviewed_complaint,3,minutes,time-and-motion with 2 dispatchers,fairly sure
+reviewer_cost_per_hour,18,USD,HR rate,confirmed
+hosting_option_A_monthly,2400,USD,provider quote,quote received
+hcwa_staff_hours_workshops_and_labelling,180,hours,estimate,guess
+hcwa_staff_cost_per_hour,35,USD,HR rate,confirmed
+staff_to_train,85,people,"dispatchers, call-centre agents, supervisors in pilot and roll-out",fairly sure
+training_cost_per_person,200,USD,"one day, including cover",fairly sure
+support_fte,0.3,people,same as other automations at HCWA,guess
+support_cost_per_fte_month,7500,USD,HR rate,confirmed

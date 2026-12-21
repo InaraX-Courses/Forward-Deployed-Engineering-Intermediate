@@ -1,0 +1,9 @@
+question,provider_answer,source,date_checked
+Where is data processed?,Gulf Cloud in-country region (processing in the country); public region abroad also exists,"Gulf Cloud Terms GC-2026-11, section 3",2 Dec 2026
+"Is data stored, and for how long?",Prompts and outputs not stored by default; abuse-monitoring logs kept 30 days unless the customer opts out in writing,"GC-2026-11, section 5.2",2 Dec 2026
+Is data used to train or improve models?,"No, not for enterprise customers","GC-2026-11, section 6.1",2 Dec 2026
+Can HCWA choose the processing region?,"Yes, per deployment; must be selected by an administrator","GC-2026-11, section 3.4",2 Dec 2026
+Which agreements will the provider sign?,Data processing addendum; breach notice within 72 hours; audit-log export,"GC-2026-11, section 9",2 Dec 2026
+Does the in-country region offer the model version tested?,Version 2 available. Version 3 shown as planned; no date given,"Gulf Cloud region catalogue, 2 Dec 2026",2 Dec 2026
+Is single sign-on included in HCWA's agreement?,Included but not yet switched on,Contract schedule 2,2 Dec 2026
+What does the provider say about outages?,Target availability 99.5% a month; no refund clause below 99%,"GC-2026-11, section 11",2 Dec 2026

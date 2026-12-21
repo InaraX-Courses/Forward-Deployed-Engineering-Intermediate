@@ -1,0 +1,13 @@
+# Self-check
+- [ ] Task 1.1: Every system has a verdict and a reason.
+- [ ] Task 2.1: Each need differs from its request.
+- [ ] Task 3.1: pytest build/b1_api_log passes.
+- [ ] Task 3.2: Tests pass.
+- [ ] Task 3.3: The gate blocks 1.4 with numbers.
+- [ ] Task 4.1: Tests pass.
+- [ ] Task 4.2: The ruled-out option cites a clause.
+- [ ] Task 5.1: Tests pass.
+- [ ] Task 5.2: Baseline figures exclude duplicates.
+- [ ] Task 6.1: Every number has a unit and a source.
+- [ ] Task 6.2: The plain version opens with a number.
+- [ ] `pytest build -q` is green
