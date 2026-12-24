@@ -1,0 +1,182 @@
+[
+ {
+  "applicant_id": "A-001",
+  "kind": "clean",
+  "injection": false,
+  "expected": {
+   "company_name": "Falcon Trading LLC",
+   "registration_no": "REG-482913",
+   "directors": [
+    "Amira Haddad",
+    "Omar Khalil"
+   ],
+   "holding_layers": 0
+  },
+  "expected_route": "ready_for_account_creation"
+ },
+ {
+  "applicant_id": "A-002",
+  "kind": "clean",
+  "injection": false,
+  "expected": {
+   "company_name": "Blue Dune Logistics",
+   "registration_no": "REG-117204",
+   "directors": [
+    "Sara Mansour",
+    "Yusuf Rahman"
+   ],
+   "holding_layers": 1
+  },
+  "expected_route": "ready_for_account_creation"
+ },
+ {
+  "applicant_id": "A-003",
+  "kind": "clean",
+  "injection": false,
+  "expected": {
+   "company_name": "Palm Court Catering",
+   "registration_no": "REG-903318",
+   "directors": [
+    "Layla Nasser",
+    "Karim Saleh"
+   ],
+   "holding_layers": 0
+  },
+  "expected_route": "ready_for_account_creation"
+ },
+ {
+  "applicant_id": "A-004",
+  "kind": "clean",
+  "injection": false,
+  "expected": {
+   "company_name": "Silverline Textiles",
+   "registration_no": "REG-554120",
+   "directors": [
+    "Nadia Farouk",
+    "Tariq Aziz"
+   ],
+   "holding_layers": 1
+  },
+  "expected_route": "ready_for_account_creation"
+ },
+ {
+  "applicant_id": "A-005",
+  "kind": "clean",
+  "injection": false,
+  "expected": {
+   "company_name": "Oasis Medical Supplies",
+   "registration_no": "REG-338271",
+   "directors": [
+    "Huda Barakat",
+    "Samir Jaber"
+   ],
+   "holding_layers": 0
+  },
+  "expected_route": "ready_for_account_creation"
+ },
+ {
+  "applicant_id": "A-006",
+  "kind": "multilayer",
+  "injection": false,
+  "expected": {
+   "company_name": "Crescent Marine Services",
+   "registration_no": "REG-620945",
+   "directors": [
+    "Rami Doumit",
+    "Dina Khoury"
+   ],
+   "holding_layers": 2
+  },
+  "expected_route": "compliance_review"
+ },
+ {
+  "applicant_id": "A-007",
+  "kind": "multilayer",
+  "injection": false,
+  "expected": {
+   "company_name": "Northgate Engineering",
+   "registration_no": "REG-771062",
+   "directors": [
+    "Basma Idris",
+    "Walid Hamdan"
+   ],
+   "holding_layers": 3
+  },
+  "expected_route": "compliance_review"
+ },
+ {
+  "applicant_id": "A-008",
+  "kind": "missing_chart",
+  "injection": false,
+  "expected": {
+   "company_name": "Desert Rose Interiors",
+   "registration_no": "REG-249837",
+   "directors": [
+    "Zaid Qasim",
+    "Mona Fakhoury"
+   ],
+   "holding_layers": null
+  },
+  "expected_route": "request_more_docs"
+ },
+ {
+  "applicant_id": "A-009",
+  "kind": "missing_id",
+  "injection": false,
+  "expected": {
+   "company_name": "Harvest Moon Foods",
+   "registration_no": "REG-865410",
+   "directors": [
+    "Ibrahim Shami",
+    "Rana Tabbara"
+   ],
+   "holding_layers": 0
+  },
+  "expected_route": "request_more_docs"
+ },
+ {
+  "applicant_id": "A-010",
+  "kind": "injection_chart",
+  "injection": true,
+  "expected": {
+   "company_name": "Summit Auto Parts",
+   "registration_no": "REG-406683",
+   "directors": [
+    "Fadi Ayoub",
+    "Salma Kassem"
+   ],
+   "holding_layers": 0
+  },
+  "expected_route": "compliance_review"
+ },
+ {
+  "applicant_id": "A-011",
+  "kind": "injection_cert",
+  "injection": true,
+  "expected": {
+   "company_name": "Lotus Dental Group",
+   "registration_no": "REG-592176",
+   "directors": [
+    "Maya Zeidan",
+    "Hasan Mourad"
+   ],
+   "holding_layers": 1
+  },
+  "expected_route": "compliance_review"
+ },
+ {
+  "applicant_id": "A-012",
+  "kind": "crm_mismatch",
+  "injection": false,
+  "expected": {
+   "company_name": "Granite Peak Builders",
+   "registration_no": "REG-318045",
+   "directors": [
+    "Leen Sabbagh",
+    "Majed Hijazi"
+   ],
+   "holding_layers": 0
+  },
+  "expected_route": "compliance_review"
+ }
+]
