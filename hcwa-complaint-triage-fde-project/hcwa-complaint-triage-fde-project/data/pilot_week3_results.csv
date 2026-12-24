@@ -1,7 +1,0 @@
-slice,cases,correct,accuracy_percent,target_percent
-All pilot complaints,300,227,75.7,90
-English,210,172,81.9,90
-Arabic,90,55,61.1,90
-Complaints describing two or more problems,48,17,35.4,90
-Water quality reports reaching Regulatory Affairs within 2 hours,21,12,57.1,100
-Complaints where location was inside the message,251,214,85.3,90
